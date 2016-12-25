@@ -1,14 +1,10 @@
 Tbo 需要 PHP 的 pathinfo 滋辞，所以说本文就来说明如何开启睾贵的 pathinfo
 
-**
-
 首先需要打开你的 php.ini，搜索 ```cgi.fix_pathinfo ``` 将其改为 1
 
 ```
 cgi.fix_pathinfo = 1
 ```
-
-**
 
 > nginx
 
