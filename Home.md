@@ -5,4 +5,4 @@ Wiki 将引导你完成一个插件
 未完待续 =。=
 
 1. [代码规范](https://github.com/U2FsdGVkX1/Tbo/wiki/%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83)
-2. [文件结构](https://github.com/U2FsdGVkX1/Tbo/wiki/%E5%87%86%E5%A4%87)
+2. [文件结构](https://github.com/U2FsdGVkX1/Tbo/wiki/%E6%96%87%E4%BB%B6%E7%BB%93%E6%9E%84)
